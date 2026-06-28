@@ -1,0 +1,54 @@
+:root {
+  /* Colors */
+  --bg-primary: #080C18;
+  --bg-secondary: #0D1120;
+  --bg-card: #111827;
+  --bg-card-hover: #151E2E;
+  --border: rgba(255, 255, 255, 0.07);
+  --border-accent: rgba(0, 212, 255, 0.3);
+
+  --text-primary: #EEF2FF;
+  --text-secondary: #8892A4;
+  --text-muted: #4B5563;
+
+  --accent-cyan: #00D4FF;
+  --accent-cyan-dim: rgba(0, 212, 255, 0.15);
+  --accent-purple: #7C5CFC;
+  --accent-purple-dim: rgba(124, 92, 252, 0.15);
+  --accent-green: #00FF94;
+
+  --gradient-text: linear-gradient(135deg, #00D4FF 0%, #7C5CFC 50%, #FF6B9D 100%);
+  --gradient-card: linear-gradient(135deg, rgba(0, 212, 255, 0.05) 0%, rgba(124, 92, 252, 0.05) 100%);
+  --gradient-glow: radial-gradient(ellipse at 50% 0%, rgba(0, 212, 255, 0.15) 0%, transparent 70%);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 5rem;
+  --space-4xl: 8rem;
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* Shadows */
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.4);
+  --shadow-glow-cyan: 0 0 30px rgba(0, 212, 255, 0.2);
+  --shadow-glow-purple: 0 0 30px rgba(124, 92, 252, 0.2);
+}
